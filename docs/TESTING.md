@@ -1,0 +1,3 @@
+# Verification
+
+Run npm test for 7,236 geometry states against independent accumulated widths, full/partial spans, both modes, exact W400 example and invalid width. Pinned browser fixture uses existing Chrome and requires real native subgrid computed style and CSS.supports, actual measured guide and nested rectangles vs independent geometry, unequal independent divergence, equal parent and shared alignment within subpixel tolerance. Compare actual text receipts; keyboard/touch, draft, Undo/Reset, archive, viewport resize/remeasure, all artwork/routes, strict document overflow and no page errors/404. Eight journeys at 320/390/768/1280 widths × motion preferences. Hosted results only after actual run.
