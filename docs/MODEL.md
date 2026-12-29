@@ -1,0 +1,3 @@
+# Alignment geometry
+
+Parent has three fractional tracks weights 1,r,1, r in1/2/3 and gap8/16/24. Unit=(W−2g)/(r+2). Track starts accumulate preceding widths and gaps. Full article spans all3; partial spans latter2. Subgrid inherits parent geometry; independent divides summed span track widths equally with same gap. An independent accumulated-width oracle checks 7,236 width/ratio/gap/span/mode cases, exact examples and invalid width. Runtime reads actual parent guides and nested cell bounding boxes rather than predicting native sizes; max absolute difference in start/width per corresponding track is deviation. Rounding and browser fallback are explicitly acknowledged.
